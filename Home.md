@@ -1,6 +1,6 @@
 Koodist võib leida, et läbisin tutoriali lehelt: https://courses.cs.ut.ee/2017/PK/fall/Main/WebUI. 
 
-Liitja muutsin korrutajaks.
+Liitja muutsin korrutajaks.\n
 Esimesena leiab äraarvamismängu, mis kasutab originaalset pilti (autor on minu õde), ja palub mängijal ära arvata, kui mitu korda pildil olev mehike on võllas kõlkunud (vihjest peaks saama välja lugeda, et number on vahemikus 0-27). 
 Võllas kõlkumiste arv genereeritakse randomi abil.
 Lisatud on nupp, mis laseb laiskadel pakkujatel oma arvu ühe võrra suurendada.
