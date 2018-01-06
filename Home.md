@@ -10,4 +10,4 @@ Lisatud on nupp, mis laseb laiskadel pakkujatel oma arvu ühe võrra suurendada.
 
 Lahendamata probleem: Kui kirjutada kahekohaline arv, siis programm võtab seda kahe käiguna. 
 
-Tegin seda öösel kella neljani, sest tahtsin alguses teha midagi erilisemat. Nt nuppu "Tahad näha hirmsat pilti?", mille vajutamisel pilt ilmuks, kuid ei saanud hakkama (minu IntelliJ ei toetanud ka .css faile nagu ühes näites oli). Põhiideele sain vist ikka enam-vähem pihta.   
+Tegin seda öösel kella neljani, sest tahtsin alguses teha midagi erilisemat. Nt nuppu "Tahad näha hirmsat pilti?", mille vajutamisel pilt ilmuks, kuid ei saanud hakkama (minu IntelliJ ei toetanud ka .css faile nagu ühes näites oli).
